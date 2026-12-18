@@ -1,0 +1,31 @@
+name: Bug report
+description: Report a reproducible problem with Deckly
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "For security issues, follow SECURITY.md. Remove live QR codes, local IPs, file paths and credentials from screenshots."
+  - type: input
+    id: version
+    attributes:
+      label: Deckly version and Windows build
+      placeholder: "0.1.0, Windows 11 x64"
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Phone OS and browser version
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the action type and whether it happens after reconnecting.
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual behavior
+    validations:
+      required: true

@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+build/
+dist/
+*.spec
+deckly.json
+deckly.tmp
+error.log
+smoke.txt
+.env
+*.pyc

@@ -1,0 +1,425 @@
+{
+  "lang": "en",
+  "theme": "graphite",
+  "interval": 3,
+  "active": 0,
+  "profiles": [
+    {
+      "name": "Media",
+      "exe": "",
+      "pages": [
+        {
+          "name": "Main",
+          "cols": 4,
+          "rows": 3,
+          "buttons": [
+            {
+              "kind": "previous",
+              "name": "Previous",
+              "icon": "skip-back",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "play",
+              "name": "Play / Pause",
+              "icon": "play",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "next",
+              "name": "Next",
+              "icon": "skip-forward",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "mic",
+              "name": "Microphone",
+              "icon": "mic",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "quieter",
+              "name": "Volume −",
+              "icon": "volume-1",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "mute",
+              "name": "Mute",
+              "icon": "volume-x",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "louder",
+              "name": "Volume +",
+              "icon": "volume-2",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "screenshot",
+              "name": "Capture",
+              "icon": "camera",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "switch",
+              "name": "Switch",
+              "icon": "app-window",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "cpu",
+              "name": "CPU",
+              "icon": "cpu",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "ram",
+              "name": "RAM",
+              "icon": "memory-stick",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "watch",
+              "name": "Stopwatch",
+              "icon": "timer",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Gaming",
+      "exe": "",
+      "pages": [
+        {
+          "name": "Main",
+          "cols": 4,
+          "rows": 3,
+          "buttons": [
+            {
+              "kind": "mic",
+              "name": "Microphone",
+              "icon": "mic",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "screenshot",
+              "name": "Capture",
+              "icon": "camera",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "cpu",
+              "name": "CPU",
+              "icon": "cpu",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "ram",
+              "name": "RAM",
+              "icon": "memory-stick",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "quieter",
+              "name": "Volume −",
+              "icon": "volume-1",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "mute",
+              "name": "Mute",
+              "icon": "volume-x",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "louder",
+              "name": "Volume +",
+              "icon": "volume-2",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "switch",
+              "name": "Switch",
+              "icon": "app-window",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Streaming",
+      "exe": "",
+      "pages": [
+        {
+          "name": "Main",
+          "cols": 4,
+          "rows": 3,
+          "buttons": [
+            {
+              "kind": "StartRecord",
+              "name": "Record",
+              "icon": "circle",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "StopRecord",
+              "name": "Stop",
+              "icon": "square",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "SaveReplayBuffer",
+              "name": "Replay",
+              "icon": "history",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "mic",
+              "name": "Microphone",
+              "icon": "mic",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "quieter",
+              "name": "Volume −",
+              "icon": "volume-1",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "mute",
+              "name": "Mute",
+              "icon": "volume-x",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "louder",
+              "name": "Volume +",
+              "icon": "volume-2",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "screenshot",
+              "name": "Capture",
+              "icon": "camera",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Productivity",
+      "exe": "",
+      "pages": [
+        {
+          "name": "Main",
+          "cols": 4,
+          "rows": 3,
+          "buttons": [
+            {
+              "kind": "hotkey",
+              "name": "Copy",
+              "icon": "copy",
+              "arg": "ctrl+c",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "hotkey",
+              "name": "Paste",
+              "icon": "clipboard",
+              "arg": "ctrl+v",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "hotkey",
+              "name": "Explorer",
+              "icon": "folder",
+              "arg": "win+e",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "timer",
+              "name": "Focus",
+              "icon": "hourglass",
+              "arg": "1500",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "switch",
+              "name": "Switch",
+              "icon": "app-window",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "screenshot",
+              "name": "Capture",
+              "icon": "camera",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "watch",
+              "name": "Stopwatch",
+              "icon": "timer",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "pad",
+              "name": "Touchpad",
+              "icon": "mouse-pointer-2",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "System",
+      "exe": "",
+      "pages": [
+        {
+          "name": "Main",
+          "cols": 4,
+          "rows": 3,
+          "buttons": [
+            {
+              "kind": "cpu",
+              "name": "CPU",
+              "icon": "cpu",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "ram",
+              "name": "RAM",
+              "icon": "memory-stick",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "pad",
+              "name": "Touchpad",
+              "icon": "mouse-pointer-2",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "hotkey",
+              "name": "Explorer",
+              "icon": "folder",
+              "arg": "win+e",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "quieter",
+              "name": "Volume −",
+              "icon": "volume-1",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "mute",
+              "name": "Mute",
+              "icon": "volume-x",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "louder",
+              "name": "Volume +",
+              "icon": "volume-2",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            },
+            {
+              "kind": "mic",
+              "name": "Microphone",
+              "icon": "mic",
+              "arg": "",
+              "size": 1,
+              "color": "#e1e4e7"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
