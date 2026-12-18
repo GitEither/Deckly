@@ -1,6 +1,6 @@
-![Deckly](docs/banner.svg)
+![Deckly](banner.svg)
 
-[![Windows build](https://github.com/GitEither/Deckly/actions/workflows/windows.yml/badge.svg)](https://github.com/GitEither/Deckly/actions/workflows/windows.yml) · **[Скачать для Windows x64](https://github.com/GitEither/Deckly/releases/tag/v0.1.0)**
+[![Windows build](https://github.com/GitEither/Deckly/actions/workflows/windows.yml/badge.svg)](https://github.com/GitEither/Deckly/actions/workflows/windows.yml) · **[Скачать для Windows x64](https://github.com/GitEither/Deckly/releases/download/v0.1.0/Deckly.exe)**
 
 **Windows 10/11 x64** · **MIT** · **Preview 0.1.0**
 
@@ -9,11 +9,11 @@
 > [!IMPORTANT]
 > Используйте только доверенную сеть. Трафик не шифруется. Не публикуйте действующий QR-код и файл deckly.json.
 
-[English](README.md) · [Сборка](docs/BUILD.md) · [Архитектура](docs/ARCHITECTURE.md)
+[English](../README.md) · [Сборка](BUILD.md) · [Архитектура](ARCHITECTURE.md)
 
 Deckly превращает смартфон в панель управления Windows. Достаточно браузера на телефоне. Проект работает в локальной сети без регистрации, внешних серверов и телеметрии. Лицензия MIT.
 
-![Светлая тема](docs/light.png)
+![Светлая тема](light.png)
 
 ## Первый запуск
 
@@ -38,4 +38,4 @@ hotkey Ctrl+Shift+S
 
 Файл deckly.json создаётся рядом с EXE. Не публикуйте его. Для переноса используйте экспорт профилей. Загружайте только проверенные JSON-файлы. Если телефон не подключается, проверьте адрес адаптера, изоляцию клиентов Wi-Fi и доступ для частной сети. Не отключайте брандмауэр.
 
-[Статус и ограничения](PROJECT_STATUS.md) · [Интерфейс телефона](docs/mobile.png) · [Редактор](docs/editor.png)
+[Статус и ограничения](PROJECT_STATUS.md) · [Интерфейс телефона](mobile.png) · [Редактор](editor.png)

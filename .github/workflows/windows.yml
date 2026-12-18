@@ -4,6 +4,9 @@ permissions:
   contents: read
 jobs:
   portable:
+    defaults:
+      run:
+        working-directory: src
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
@@ -11,11 +14,12 @@ jobs:
         with:
           python-version: '3.13'
           cache: pip
+          cache-dependency-path: src/requirements.txt
       - run: python -m pip install -r requirements.txt
-      - run: python -m unittest -v
+      - run: python -m unittest discover -s tests -v
       - run: ./build.ps1
       - uses: actions/upload-artifact@v4
         with:
           name: Deckly-Windows-x64
-          path: dist/Deckly.exe
+          path: src/dist/Deckly.exe
           if-no-files-found: error
